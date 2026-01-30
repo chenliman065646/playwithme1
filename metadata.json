@@ -1,0 +1,7 @@
+{
+  "name": "陪我玩 (Play With Me)",
+  "description": "一个为家长设计的创意游戏推荐应用，灵感源自《陪孩子玩的100种游戏》。支持语音播放玩法和AI生成游戏示意图。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
